@@ -6,7 +6,7 @@
 - /webbud ??? rename to /bud bud.qing.tk
 - /poem
 
-- /xue xue.qing.tk 学习XuéXí
+- /xue qing.tk/xue      学习XuéXí
 - /math math.qing.tk ⭢ 2293.fun
 - /music music.qing.tk ♪.qing.tk
 - 
